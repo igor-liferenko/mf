@@ -9,7 +9,7 @@ int name_offset = 0;
 if (length(name) >= length(MF_area) &&
     strncmp(str_pool+str_start[name], str_pool+str_start[MF_area], length(MF_area)) == 0)
   name_offset = length(MF_area) - strlen("MFinputs/");
-str_room(length(name));
+str_room(length(name)-name_offset);
 for (int j=str_start[name]+name_offset; j<=str_start[name+1]-1; j++) append_char(so(str_pool[j]));
 str_number printed_name=make_string();
 if (term_offset+length(printed_name) > max_print_line-2) print_ln();
