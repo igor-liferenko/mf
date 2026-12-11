@@ -15,5 +15,5 @@ str_number printed_name=make_string();
 if (term_offset+length(printed_name) > max_print_line-2) print_ln();
 else if ((term_offset > 0)||(file_offset > 0)) print_char(' ');
 print_char('(');incr(open_parens);slow_print(printed_name);update_terminal;
-flush_string;
+flush_string(printed_name);
 @z
