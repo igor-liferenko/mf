@@ -42,7 +42,7 @@
  
  @<Glob...@>=
 -uint8_t @!name_of_file0[file_name_size], *const @!name_of_file = @!name_of_file0-1;@;@/
-+unsigned char name_of_file0[file_name_size+1], *const name_of_file = name_of_file0-1;
++char name_of_file0[file_name_size+1], *const name_of_file = name_of_file0-1;
     /*on some systems this may be a \&{record} variable*/ 
  uint8_t @!name_length;@/ /*this many characters are actually
    relevant in |name_of_file| (the rest are blank)*/ 
@@ -292,7 +292,7 @@
  
  @<Glob...@>=
 -uint8_t @!MF_base_default0[base_default_length], *const @!MF_base_default = @!MF_base_default0-1;
-+unsigned char MF_base_default0[base_default_length+1], *const MF_base_default = MF_base_default0-1;
++char MF_base_default0[base_default_length+1], *const MF_base_default = MF_base_default0-1;
  
  @ @<Set init...@>=
 -MF_base_default="MFbases:plain.base";
@@ -323,7 +323,7 @@
  uint16_t @!l; /*end of first input line*/ 
  int @!m; /*the current month*/ 
 -uint8_t @!months0[36], *const @!months = @!months0-1; /*abbreviations of month names*/ 
-+unsigned char months0[36+1], *const months = months0-1; /*abbreviations of month names*/
++char months0[36+1], *const months = months0-1; /*abbreviations of month names*/
  old_setting=selector;
  if (job_name==0) job_name=@<|"mfput"|@>;
  @.mfput@>
