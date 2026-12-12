@@ -14,8 +14,8 @@ initialize(); /*set global variables to their starting values*/
 #ifndef INIT
 if (getenv("base")) {
   strncpy(name_of_file+1, MF_base_default+1, base_area_length);
-  strcat(name_of_file+1, getenv("base"));
-  strcat(name_of_file+1, ".base");
+  strcpy(name_of_file+1+base_area_length, getenv("base"));
+  strcat(name_of_file+1, MF_base_default+1+base_default_length-base_ext_length);
   assert(w_open_in(&base_file));
   term_out.f=fopen("/dev/null","w"); assert(load_base_file()); fclose(term_out.f); term_out.f=stdout;
   w_close(&base_file);
