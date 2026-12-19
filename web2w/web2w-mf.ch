@@ -29,13 +29,13 @@
 @z
 
 @x
-TeXinputs_no=predefine("\"TeXinputs:\"",PID,0); 
+TeXinputs_no=predefine("\"TeXinputs:\"",PID,0);
 @y
-TeXinputs_no=predefine("\"MFinputs:\"",PID,0); 
+TeXinputs_no=predefine("\"MFinputs:\"",PID,0);
 @z
 
 @x
-fmt_no=predefine("\".fmt\"",PID,0); 
+fmt_no=predefine("\".fmt\"",PID,0);
 @y
-fmt_no=predefine("\".base\"",PID,0); 
+fmt_no=predefine("\".base\"",PID,0);
 @z

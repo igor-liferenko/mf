@@ -24,7 +24,7 @@ char *screen_prog, *screen_name = "online-display";
 @x
 @p bool init_screen(void)
 {@+return false;
-} 
+}
 @y
 @p bool init_screen(void)
 {
@@ -45,13 +45,13 @@ char *screen_prog, *screen_name = "online-display";
 @z
 
 @x
-void update_screen(void) /*will be called only if |init_screen| returns |true|*/ 
+void update_screen(void) /*will be called only if |init_screen| returns |true|*/
 {
 #ifdef @!INIT
 wlog_ln("Calling UPDATESCREEN");
 #endif
- /*for testing only*/ 
-} 
+ /*for testing only*/
+}
 @y
 void update_screen(void) /*will be called only if |init_screen| returns |true|*/
 {
@@ -106,11 +106,11 @@ int @!c;
 #endif
 @/
 #ifdef @!INIT
-wlog_cr; /*this will be done only after |init_screen==true|*/ 
+wlog_cr; /*this will be done only after |init_screen==true|*/
 wlog_ln("Calling BLANKRECTANGLE(%d,%d,%d,%d)", left_col,
   right_col, top_row, bot_row);
 #endif
-} 
+}
 @y
 @p void blank_rectangle(screen_col @!left_col, screen_col @!right_col,
   screen_row @!top_row, screen_row @!bot_row)
@@ -128,8 +128,8 @@ wlog_ln("Calling BLANKRECTANGLE(%d,%d,%d,%d)", left_col,
 @x
 @p void paint_row(screen_row @!r, pixel_color @!b,@!screen_col *@!a,
   screen_col @!n)
-{@+int @!k; /*an index into |a|*/ 
-screen_col @!c; /*an index into |screen_pixel|*/ 
+{@+int @!k; /*an index into |a|*/
+screen_col @!c; /*an index into |screen_pixel|*/
 #if 0
 @+k=0;c=(*a)[0];
 @/do@+{incr(k);
@@ -141,13 +141,13 @@ screen_col @!c; /*an index into |screen_pixel|*/
 @/
 #ifdef @!INIT
 wlog("Calling PAINTROW(%d,%d;", r, b);
-   /*this is done only after |init_screen==true|*/ 
-for (k=0; k<=n; k++) 
+   /*this is done only after |init_screen==true|*/
+for (k=0; k<=n; k++)
   {  wlog("%d", a[k]);if (k!=n) wlog(",");
-  } 
+  }
 wlog_ln(")");
 #endif
-} 
+}
 @y
 @p void paint_row(screen_row r, pixel_color b, screen_col *a, screen_col n)
 {
